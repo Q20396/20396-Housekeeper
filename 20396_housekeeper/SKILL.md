@@ -45,3 +45,6 @@ Vertical 9:16 candid indoor selfie portrait video, 10 seconds duration. A young 
 - 犬：圆润鹅蛋脸，圆眼，阳光亲和
 - 雀斑：小鹅蛋脸，浅雀斑，自然清新
 - 狐：窄长脸，上挑眼，妩媚成熟
+
+## 水印（2026-12-30）
+生成图/视频加水印：20396 Housekeeper。位置右下角，不遮脸。演示页、README、提示词模板同带指纹 20396-HOUSEKEEPER-FP-20261230。
